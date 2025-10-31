@@ -1,0 +1,94 @@
+/* RESET DO CSS 🌸🎀🩰💋💄🩷🧼💮🪷*/
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&family=Pirata+One&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+
+/* ---------- VARIÁVEIS DE CORES ---------- */
+:root {
+    --cor-fundo: #ffd2de;
+    --cor-texto: #2c2c2c;
+    --cor-primaria: #e496ad;
+
+  }
+  
+  /* ---------- MODO ESCURO ---------- */
+  body.dark-mode {
+    --cor-fundo: #240202;
+    --cor-texto: #ffffff;
+    --cor-primaria: #7e0101;
+ 
+    
+  }
+  
+  /* ---------- ESTILOS GERAIS ---------- */
+  body {
+    font-family: "spectral", sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+    transition: all 0.3s ease;
+    line-height: 1.6;
+  }
+  
+  header {
+    background-color: var(--cor-primaria);
+    text-align: center;
+    padding: 2rem 1rem;
+    position: relative;
+  }
+  
+  .foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  h1 {
+    margin: 1rem 0 0.3rem;
+    font-family: nosifer;
+  }
+  
+  #tema-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 1.2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  #tema-btn:hover {
+    transform: scale(1.2);
+  }
+  
+  main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  
+  section {
+    margin-bottom: 2rem;
+  }
+  
+  h3 {
+    color: var(--cor-primaria);
+    border-bottom: 2px solid var(--cor-primaria);
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-family: "pirata one";
+  }
+  
+  ul {
+    list-style-type: "💮 ";
+    padding-left: 1rem;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--cor-primaria);
+    font-size: 0.9rem;
+  }
